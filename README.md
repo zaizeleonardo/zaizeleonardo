@@ -28,7 +28,7 @@ API REST que conecta candidatos e empresas e calcula a **compatibilidade entre o
 - Java 21 · Spring Boot · Spring Security · JWT · MySQL
 - Perfis de candidato, empresa e administrador com controle de acesso
 - Documentação com Swagger, testes com JUnit/Mockito, Docker e CI no GitHub Actions
-- **Em produção:** API no Railway e [frontend em React na Vercel](https://conecta-plus-front.vercel.app)
+- **Em produção:** [API no Render](https://conecta-plus-api.onrender.com/swagger-ui.html) (documentação Swagger) e [frontend em React na Vercel](https://conecta-plus-front.vercel.app)
 
 #### [Legal Document Analyzer](https://github.com/zaizeleonardo/LegalDocumentAnalyzer)
 Análise de documentos jurídicos com Python e IA: extração de entidades (nomes, datas, valores, cláusulas) com spaCy e resumo automático com Transformers.
